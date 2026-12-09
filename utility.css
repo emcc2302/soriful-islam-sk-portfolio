@@ -36,15 +36,15 @@
 /* Project Images */
 
 .card:nth-of-type(1) {
-  background: url(./assets/project/project-one.png) center center / cover no-repeat;
+  background: url(./assets/project/project-nexmeet.png) center center / cover no-repeat;
 }
 
 .card:nth-of-type(2) {
-  background: url(./assets/project/project-roomora.png) center center / cover no-repeat;
+  background: url(./assets/project/project-one.png) center center / cover no-repeat;
 }
 
 .card:nth-of-type(3) {
-  background: url(./assets/project/project-cur.png) center center / cover no-repeat;
+  background: url(./assets/project/project-roomora.png) center center / cover no-repeat;
 }
 
 /* .card:nth-of-type(3) {
@@ -52,13 +52,13 @@
 } */
 
 .card:nth-of-type(4) {
-  background: url(./assets/project/project-five.png) center center / cover no-repeat;
+  background: url(./assets/project/project-metroflow.png) center center / cover no-repeat;
 }
 
 .card:nth-of-type(5) {
-  background: url(./assets/project/project-nine.png) center center / cover no-repeat;
+  background: url(./assets/project/project-axiora.png) center center / cover no-repeat;
 }
 
 .card:nth-of-type(6) {
-  background: url(./assets/project/project-eleven.png) center center / cover no-repeat;
+  background: url(./assets/project/project-cur.png) center center / cover no-repeat;
 }

@@ -29,6 +29,30 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       title: "Project Seven",
       tech: "HTML, CSS, JS",
+      github: "https://github.com/emcc2302/secret_message_encoder",
+      live: "https://emcc2302.github.io/secret_message_encoder/",
+      img: "assets/project/project-five.png",
+    },
+
+    {
+      title: "Project Eight",
+      tech: "HTML, CSS, JS",
+      github: "https://github.com/emcc2302/health-tracker",
+      live: "https://emcc2302.github.io/health-tracker/",
+      img: "assets/project/project-nine.png",
+    },
+
+    {
+      title: "Project Nine",
+      tech: "HTML, CSS, JS, REST API",
+      github: "https://github.com/emcc2302/weather-information",
+      live: "https://emcc2302.github.io/weather-information/",
+      img: "assets/project/project-eleven.png",
+    },
+
+    {
+      title: "Project Ten",
+      tech: "HTML, CSS, JS",
       github: "https://github.com/emcc2302/BMI-Calculation",
       live: "https://emcc2302.github.io/BMI-Calculation/",
       img: "assets/project/project-four.png",
@@ -36,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
 {
-      title: "Project Eight",
+      title: "Project Eleven",
       tech: "HTML, CSS, JS",
       github: "https://github.com/emcc2302/TIC-TAC-TOE-GAME-JS",
       live: "https://emcc2302.github.io/TIC-TAC-TOE-GAME-JS/",
@@ -45,14 +69,14 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     {
-      title: "Project Nine",
+      title: "Project Twelve",
       tech: "HTML, CSS",
       github: "https://github.com/emcc2302/Ecommerce",
       live: "https://sorifulislamsk-ecommerce.netlify.app/",
       img: "assets/project/project-three.png",
     },
     {
-      title: "Project Ten",
+      title: "Project Thirteen",
       tech: "HTML, CSS",
 
       github: "https://github.com/emcc2302/banglar-shasya-bima",
@@ -63,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
      {
-      title: "Project Eleven",
+      title: "Project Fourteen",
       tech: "HTML, CSS, JS , GSAP",
       github: "https://github.com/emcc2302/sidcup_family_golf_clone",
       live: "https://emcc2302.github.io/sidcup_family_golf_clone/",
@@ -73,7 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
   
    
     {
-      title: "Project Twelve",
+      title: "Project Fifteen",
       tech: "HTML, CSS, JS",
       github: "https://github.com/emcc2302/simple-calculator",
       live: "https://emcc2302.github.io/simple-calculator/",
@@ -81,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
      {
-      title: "Project Thirteen",
+      title: "Project Sixteen",
       tech: "HTML, CSS",
       github: "https://github.com/emcc2302/Amazon-Clone",
       live: "#",
