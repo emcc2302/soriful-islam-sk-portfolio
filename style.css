@@ -160,13 +160,13 @@ nav .header-content {
 
 nav .header-content a:not(.btn) {
   position: relative;
-  padding: 0.5rem 0.9rem;
+  padding: 0.5rem 0.95rem;
   border-radius: 8px;
-  font-size: 1.02rem;
+  font-size: 1.12rem;
   font-weight: 600;
   letter-spacing: 0.01em;
   color: var(--text);
-  opacity: 0.84;
+  opacity: 0.88;
   transition:
     color 0.22s ease,
     opacity 0.22s ease,
@@ -482,9 +482,9 @@ body.light-mode .section-eyebrow {
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.45rem;
-  font-size: clamp(1.18rem, 1.04rem + 0.7vw, 1.52rem);
+  font-size: clamp(1.3rem, 1.12rem + 0.8vw, 1.68rem);
   font-weight: 600;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1.15rem;
 }
 
 .role-prefix {
@@ -523,7 +523,7 @@ body.light-mode .section-eyebrow {
 
 .hero-summary {
   font-family: "Bricolage Grotesque", sans-serif;
-  font-size: clamp(1.06rem, 1rem + 0.35vw, 1.2rem);
+  font-size: clamp(1.12rem, 1.04rem + 0.4vw, 1.28rem);
   color: var(--text-muted);
   max-width: 58ch;
   margin-bottom: 1.9rem;
@@ -712,14 +712,14 @@ body.light-mode .social-icon a:hover {
 
 .about-content h3 {
   font-family: "Bricolage Grotesque", sans-serif;
-  font-size: clamp(1.45rem, 1.2rem + 0.85vw, 1.9rem);
+  font-size: clamp(1.55rem, 1.3rem + 0.9vw, 2.05rem);
   margin-bottom: 0.85rem;
 }
 
 .about-content p {
   font-family: "Bricolage Grotesque", sans-serif;
   color: var(--text-muted);
-  font-size: 1.08rem;
+  font-size: 1.15rem;
   line-height: 1.72;
   margin-bottom: 1.5rem;
 }
@@ -808,7 +808,7 @@ body.light-mode .experience-card:hover {
 
 .experience-top h3 {
   font-family: "Bricolage Grotesque", sans-serif;
-  font-size: 1.32rem;
+  font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 0.3rem;
 }
@@ -816,7 +816,7 @@ body.light-mode .experience-card:hover {
 .experience-top h4 {
   font-family: "Bricolage Grotesque", sans-serif;
   color: var(--accent-cyan);
-  font-size: 1.05rem;
+  font-size: 1.12rem;
   font-weight: 600;
 }
 
@@ -840,7 +840,7 @@ body.light-mode .experience-top h4 {
   padding-left: 1.15rem;
   margin-bottom: 1.35rem;
   color: var(--text-muted);
-  font-size: 1.04rem;
+  font-size: 1.1rem;
   line-height: 1.7;
 }
 
@@ -993,7 +993,7 @@ body.light-mode .skill:hover {
 
 .projects-header p {
   font-family: "Bricolage Grotesque", sans-serif;
-  font-size: clamp(1.04rem, 0.98rem + 0.3vw, 1.16rem);
+  font-size: clamp(1.12rem, 1.04rem + 0.35vw, 1.25rem);
   color: var(--text-muted);
   margin-top: 0.75rem;
 }
@@ -1143,7 +1143,7 @@ body.light-mode .project-actions a:hover {
 
 .project-desc {
   font-family: "Bricolage Grotesque", sans-serif;
-  font-size: 0.98rem;
+  font-size: 1.05rem;
   line-height: 1.58;
   color: var(--text-muted);
   display: -webkit-box;

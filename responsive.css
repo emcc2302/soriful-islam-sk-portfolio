@@ -87,7 +87,7 @@
   nav .header-content a:not(.btn) {
     padding: 0.65rem 0.75rem;
     border-radius: 10px;
-    font-size: 0.98rem;
+    font-size: 1.06rem;
   }
 
   nav .header-content a:not(.btn)::after {
@@ -145,7 +145,7 @@
   }
 
   .hero-summary {
-    font-size: 0.96rem;
+    font-size: 1.02rem;
     line-height: 1.58;
     margin-bottom: 1.35rem;
   }
@@ -194,7 +194,7 @@
   }
 
   .experience-points {
-    font-size: 0.92rem;
+    font-size: 0.98rem;
     line-height: 1.55;
     margin-bottom: 0.9rem;
   }
@@ -231,7 +231,7 @@
   }
 
   .project-desc {
-    font-size: 0.82rem;
+    font-size: 0.92rem;
   }
 
   .project-tags span {
