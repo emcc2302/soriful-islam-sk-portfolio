@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/emcc2302/secret_message_encoder",
       live: "https://emcc2302.github.io/secret_message_encoder/",
-      img: "assets/project/project-five.png",
+      img: "assets/project/project-five.webp",
     },
     {
       index: "08",
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/emcc2302/health-tracker",
       live: "https://emcc2302.github.io/health-tracker/",
-      img: "assets/project/project-nine.png",
+      img: "assets/project/project-nine.webp",
     },
     {
       index: "09",
@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript", "REST API"],
       github: "https://github.com/emcc2302/weather-information",
       live: "https://emcc2302.github.io/weather-information/",
-      img: "assets/project/project-eleven.png",
+      img: "assets/project/project-eleven.webp",
     },
     {
       index: "10",
@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/emcc2302/BMI-Calculation",
       live: "https://emcc2302.github.io/BMI-Calculation/",
-      img: "assets/project/project-four.png",
+      img: "assets/project/project-four.webp",
     },
     {
       index: "11",
@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/emcc2302/TIC-TAC-TOE-GAME-JS",
       live: "https://emcc2302.github.io/TIC-TAC-TOE-GAME-JS/",
-      img: "assets/project/project-six.jpg",
+      img: "assets/project/project-six.webp",
     },
     {
       index: "12",
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS"],
       github: "https://github.com/emcc2302/Ecommerce",
       live: "https://sorifulislamsk-ecommerce.netlify.app/",
-      img: "assets/project/project-three.png",
+      img: "assets/project/project-three.webp",
     },
     {
       index: "13",
@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS"],
       github: "https://github.com/emcc2302/banglar-shasya-bima",
       live: "https://emcc2302.github.io/banglar-shasya-bima/",
-      img: "assets/project/project-eight.png",
+      img: "assets/project/project-eight.webp",
     },
     {
       index: "14",
@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript", "GSAP"],
       github: "https://github.com/emcc2302/sidcup_family_golf_clone",
       live: "https://emcc2302.github.io/sidcup_family_golf_clone/",
-      img: "assets/project/project-two.png",
+      img: "assets/project/project-two.webp",
     },
     {
       index: "15",
@@ -105,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/emcc2302/simple-calculator",
       live: "https://emcc2302.github.io/simple-calculator/",
-      img: "assets/project/project-twelve.png",
+      img: "assets/project/project-twelve.webp",
     },
     {
       index: "16",
@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
       tech: ["HTML", "CSS"],
       github: "https://github.com/emcc2302/Amazon-Clone",
       live: "#",
-      img: "assets/project/project-seven.png",
+      img: "assets/project/project-seven.webp",
     },
   ];
 
