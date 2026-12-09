@@ -82,20 +82,21 @@ nav {
   left: 0;
   z-index: 1000;
   width: 100%;
-  min-height: 70px;
-  padding: 0.75rem clamp(1.25rem, 4vw, 3.5rem);
+  min-height: 76px;
+  padding-block: 0.75rem;
+  padding-inline: max(3%, calc((100% - 1440px) / 2));
   display: flex;
   align-items: center;
   justify-content: space-between;
   background: var(--nav-bg);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
 
 .brand-logo {
   font-family: "Cinzel", serif;
-  font-size: 1.45rem;
+  font-size: 1.65rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--text);
@@ -108,41 +109,60 @@ nav {
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.15rem;
 }
 
 nav .header-content {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 0.45rem;
 }
 
 nav .header-content a:not(.btn) {
   position: relative;
-  font-size: 0.92rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 1.02rem;
   font-weight: 600;
-  color: var(--text-muted);
-  transition: color 0.22s ease;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  opacity: 0.84;
+  transition:
+    color 0.22s ease,
+    opacity 0.22s ease,
+    background-color 0.22s ease;
 }
 
 nav .header-content a:not(.btn)::after {
   content: "";
   position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 0;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.25rem;
   height: 2px;
-  background: var(--accent-pink);
+  background: var(--accent-gold);
   border-radius: 2px;
-  transition: width 0.25s ease;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 nav .header-content a:not(.btn):hover {
-  color: var(--text);
+  opacity: 1;
+  color: var(--accent-gold);
+  background: var(--surface);
 }
 
 nav .header-content a:not(.btn):hover::after {
-  width: 100%;
+  transform: scaleX(1);
+}
+
+nav .header-content .nav-link.btn {
+  margin-left: 0.55rem;
+  padding: 0.58rem 1.25rem;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
 }
 
 /* Buttons */
@@ -209,8 +229,8 @@ body.light-mode .btn-outline:hover {
 /* Theme Switch */
 .theme-switch {
   position: relative;
-  width: 34px;
-  height: 34px;
+  width: 38px;
+  height: 38px;
   flex-shrink: 0;
 }
 
@@ -227,7 +247,7 @@ body.light-mode .btn-outline:hover {
   place-items: center;
   width: 100%;
   height: 100%;
-  border-radius: 50%;
+  border-radius: 10px;
   background: var(--surface);
   border: 1px solid var(--border);
   cursor: pointer;
@@ -253,11 +273,11 @@ body.light-mode .btn-outline:hover {
   opacity: 1;
 }
 
-.theme-switch input:checked + .toggle-icons .sun {
+.theme-switch input:checked+.toggle-icons .sun {
   opacity: 1;
 }
 
-.theme-switch input:checked + .toggle-icons .moon {
+.theme-switch input:checked+.toggle-icons .moon {
   opacity: 0;
 }
 
@@ -582,6 +602,7 @@ body.light-mode .social-icon a:hover {
     opacity: 0;
     transform: translateY(22px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -601,10 +622,13 @@ body.light-mode .social-icon a:hover {
 }
 
 @keyframes organicMorph {
-  0%, 100% {
+
+  0%,
+  100% {
     border-radius: 38% 62% 54% 46% / 44% 38% 62% 56%;
     transform: translateY(0);
   }
+
   50% {
     border-radius: 54% 46% 38% 62% / 56% 52% 48% 44%;
     transform: translateY(-10px);
@@ -853,6 +877,27 @@ body.light-mode .experience-status {
   width: 44px;
   height: 44px;
   object-fit: contain;
+}
+
+.skill img.dark-invert {
+  filter: invert(1);
+}
+
+body.light-mode .skill img.dark-invert {
+  filter: none;
+}
+
+.skill-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-size: 1.65rem;
+  color: var(--accent-gold);
+}
+
+body.light-mode .skill-icon {
+  color: var(--accent-pink);
 }
 
 .skill p {
@@ -1245,6 +1290,7 @@ body.light-mode .contact-form textarea:focus {
 
 /* Motion & Scroll Reveal (Compositor-only, Reduced-Motion Safe) */
 @media (prefers-reduced-motion: no-preference) {
+
   .reveal-item,
   .project-card {
     transition:

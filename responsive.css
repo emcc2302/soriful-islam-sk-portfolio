@@ -81,6 +81,7 @@
   }
 
   nav .header-content .btn-primary {
+    margin-left: 0;
     margin-top: 0.45rem;
     width: 100%;
   }
@@ -108,29 +109,36 @@
   }
 
   .hero-text h1 {
-    font-size: clamp(1.85rem, 7.2vw, 2.4rem);
+    font-size: clamp(1.28rem, 5.4vw, 1.85rem);
+    white-space: nowrap;
     margin-bottom: 0.55rem;
   }
 
   .hero-role-wrap {
+    flex-wrap: nowrap;
     margin-bottom: 0.85rem;
   }
 
   .role-rotator {
     min-width: 0;
-    width: 100%;
-    font-size: 1.05rem;
+    width: auto;
+    max-width: 100%;
+    font-size: clamp(0.88rem, 3.8vw, 1.05rem);
+  }
+
+  .role-item {
+    white-space: nowrap;
   }
 
   .hero-summary {
-    font-size: 0.93rem;
+    font-size: 0.9rem;
     line-height: 1.55;
-    margin-bottom: 1.4rem;
+    margin-bottom: 1.35rem;
   }
 
   .hero-actions {
     gap: 0.65rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 1.35rem;
   }
 
   .hero-actions .btn {
@@ -139,25 +147,46 @@
     font-size: 0.8rem;
   }
 
+  .about-container {
+    width: min(92%, 370px);
+    padding: 1.1rem;
+    gap: 1.1rem;
+  }
+
   .experience-container {
     grid-template-columns: 1fr;
-    gap: 1.15rem;
+    gap: 1rem;
   }
 
   .experience-top {
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.55rem;
-    margin-bottom: 0.95rem;
+    gap: 0.45rem;
+    margin-bottom: 0.75rem;
   }
 
   .experience-card {
-    padding: 1.25rem 1.1rem 1.2rem 1.35rem;
+    width: min(92%, 370px);
+    margin-inline: auto;
+    padding: 1rem 1rem 1rem 1.2rem;
+  }
+
+  .experience-top h3 {
+    font-size: 1rem;
+  }
+
+  .experience-top h4 {
+    font-size: 0.86rem;
   }
 
   .experience-points {
-    font-size: 0.88rem;
-    margin-bottom: 1.1rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    margin-bottom: 0.9rem;
+  }
+
+  .experience-points li {
+    margin-bottom: 0.4rem;
   }
 
   #projects {
@@ -166,17 +195,40 @@
 
   .project {
     grid-template-columns: 1fr;
-    gap: 1.15rem;
+    gap: 1rem;
+  }
+
+  .project-card {
+    width: min(92%, 370px);
+    margin-inline: auto;
+  }
+
+  .project-media {
+    aspect-ratio: 16 / 9;
   }
 
   .project-body {
-    padding: 1rem 1.05rem 1.1rem;
-    gap: 0.6rem;
+    padding: 0.9rem 0.95rem 1rem;
+    gap: 0.5rem;
+  }
+
+  .project-header h3 {
+    font-size: 0.98rem;
+  }
+
+  .project-desc {
+    font-size: 0.82rem;
+  }
+
+  .project-tags span {
+    font-size: 0.68rem;
+    padding: 0.2rem 0.5rem;
   }
 
   .contact-form {
-    padding: 1.2rem;
-    gap: 0.8rem;
+    width: min(92%, 370px);
+    padding: 1.05rem;
+    gap: 0.75rem;
   }
 
   .contact-form .input-box {
@@ -224,9 +276,14 @@
     gap: 0.45rem;
   }
 
-  .skill img {
+  .skill img,
+  .skill-icon {
     width: 34px;
     height: 34px;
+  }
+
+  .skill-icon {
+    font-size: 1.3rem;
   }
 
   .skill p {
