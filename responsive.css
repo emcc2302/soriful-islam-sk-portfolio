@@ -14,7 +14,7 @@
 
   .hero-visual {
     order: -1;
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .profile-stage {
