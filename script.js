@@ -285,6 +285,16 @@ document.addEventListener("DOMContentLoaded", () => {
     dateEl.textContent = String(new Date().getFullYear());
   }
 
+  // Sticky floating pill navbar on scroll
+  const navbar = document.querySelector("header nav");
+  if (navbar) {
+    const updateNavbarState = () => {
+      navbar.classList.toggle("is-scrolled", window.scrollY > 24);
+    };
+    updateNavbarState();
+    window.addEventListener("scroll", updateNavbarState, { passive: true });
+  }
+
   // Hero role text rotator
   const roleItems = document.querySelectorAll(".role-rotator .role-item");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

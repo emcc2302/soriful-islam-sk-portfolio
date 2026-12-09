@@ -45,6 +45,13 @@
     padding: 0.6rem 1rem;
   }
 
+  nav.is-scrolled {
+    top: 10px;
+    width: 94%;
+    min-height: 58px;
+    padding: 0.5rem 1rem;
+  }
+
   .hamburger {
     display: flex;
   }
@@ -64,6 +71,13 @@
     -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
     z-index: 999;
+  }
+
+  nav.is-scrolled .header-content {
+    top: calc(100% + 8px);
+    border-radius: 18px;
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.38);
   }
 
   nav .header-content.active {
