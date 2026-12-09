@@ -1,43 +1,50 @@
 /* responsive.css */
 
 @media (max-width: 992px) {
+  .hero {
+    min-block-size: auto;
+    padding: 6.25rem 0 3.5rem;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .hero-summary {
-    margin-inline: auto;
-  }
-
-  .hero-actions,
-  .social-icon {
-    justify-content: center;
+    gap: 2rem;
+    text-align: left;
   }
 
   .hero-visual {
     order: -1;
+    justify-content: flex-start;
   }
 
   .profile-stage {
-    width: min(100%, 260px);
+    width: 210px;
   }
 
   .about-container {
     grid-template-columns: 1fr;
-    text-align: center;
+    gap: 1.5rem;
+    text-align: left;
   }
 
   .about-img img {
-    margin: 0 auto;
+    width: 180px;
+    margin: 0;
   }
 
   .about-stats {
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.65rem;
   }
 }
 
 @media (max-width: 768px) {
+  nav {
+    min-height: 62px;
+    padding: 0.6rem 1rem;
+  }
+
   .hamburger {
     display: flex;
   }
@@ -45,13 +52,13 @@
   nav .header-content {
     display: none;
     position: absolute;
-    top: 70px;
+    top: 62px;
     left: 0;
     width: 100%;
     flex-direction: column;
     align-items: stretch;
-    gap: 0.4rem;
-    padding: 1rem 1.25rem 1.25rem;
+    gap: 0.35rem;
+    padding: 0.9rem 1rem 1.15rem;
     background: var(--nav-bg);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -66,7 +73,7 @@
   nav .header-content a:not(.btn) {
     padding: 0.65rem 0.75rem;
     border-radius: 10px;
-    font-size: 1rem;
+    font-size: 0.98rem;
   }
 
   nav .header-content a:not(.btn)::after {
@@ -74,30 +81,107 @@
   }
 
   nav .header-content .btn-primary {
-    margin-top: 0.5rem;
+    margin-top: 0.45rem;
     width: 100%;
+  }
+
+  .section-block {
+    padding: 2.85rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.65rem;
+  }
+
+  .hero {
+    padding: 5.5rem 0 2.75rem;
+  }
+
+  .profile-stage {
+    width: 170px;
+  }
+
+  .hero-kicker {
+    font-size: 0.76rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(1.85rem, 7.2vw, 2.4rem);
+    margin-bottom: 0.55rem;
+  }
+
+  .hero-role-wrap {
+    margin-bottom: 0.85rem;
+  }
+
+  .role-rotator {
+    min-width: 0;
+    width: 100%;
+    font-size: 1.05rem;
+  }
+
+  .hero-summary {
+    font-size: 0.93rem;
+    line-height: 1.55;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-actions {
+    gap: 0.65rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 140px;
+    padding: 0.7rem 1.1rem;
+    font-size: 0.8rem;
+  }
+
+  .experience-container {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
   }
 
   .experience-top {
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.55rem;
+    margin-bottom: 0.95rem;
   }
 
   .experience-card {
-    padding: 1.4rem 1.25rem 1.25rem 1.5rem;
+    padding: 1.25rem 1.1rem 1.2rem 1.35rem;
+  }
+
+  .experience-points {
+    font-size: 0.88rem;
+    margin-bottom: 1.1rem;
+  }
+
+  #projects {
+    padding: 2.85rem 0;
   }
 
   .project {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    gap: 1.15rem;
   }
 
   .project-body {
-    padding: 1.05rem 1.1rem 1.15rem;
+    padding: 1rem 1.05rem 1.1rem;
+    gap: 0.6rem;
+  }
+
+  .contact-form {
+    padding: 1.2rem;
+    gap: 0.8rem;
   }
 
   .contact-form .input-box {
     grid-template-columns: 1fr;
+    gap: 0.8rem;
   }
 
   .contact-form .submit-btn {
@@ -106,25 +190,46 @@
 }
 
 @media (max-width: 480px) {
-  .hero {
-    padding-top: 5.75rem;
+  .profile-stage {
+    width: 150px;
   }
 
-  .profile-stage {
-    width: 210px;
+  .about-container {
+    padding: 1.15rem;
+  }
+
+  .about-img img {
+    width: 140px;
+  }
+
+  .stat-pill {
+    padding: 0.55rem 0.65rem;
+  }
+
+  .stat-pill strong {
+    font-size: 1.05rem;
+  }
+
+  .stat-pill span {
+    font-size: 0.72rem;
   }
 
   .skills-container {
-    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
-    gap: 0.75rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.65rem;
   }
 
   .skill {
-    padding: 0.9rem 0.5rem;
+    padding: 0.85rem 0.4rem;
+    gap: 0.45rem;
   }
 
   .skill img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .skill p {
+    font-size: 0.74rem;
   }
 }
