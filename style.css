@@ -893,12 +893,15 @@ body.light-mode .skill img.dark-invert {
   display: grid;
   place-items: center;
   font-size: 1.65rem;
-  color: var(--accent-gold);
 }
 
-body.light-mode .skill-icon {
-  color: var(--accent-pink);
-}
+.icon-teal { color: #14b8a6; }
+.icon-red { color: #e11d48; }
+.icon-purple { color: #a855f7; }
+.icon-orange { color: #f97316; }
+.icon-cyan { color: #06b6d4; }
+.icon-pink { color: #ec4899; }
+.icon-green { color: #22c55e; }
 
 .skill p {
   font-size: 0.82rem;
