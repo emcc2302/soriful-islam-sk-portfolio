@@ -28,6 +28,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const extraProjects = [
     {
       index: "07",
+      title: "Currency Converter",
+      description: "Real-time currency exchange calculator with live REST API rates and dynamic country flag selection.",
+      tech: ["HTML", "CSS", "JavaScript", "REST API"],
+      github: "https://github.com/emcc2302/currency_converter",
+      live: "https://emcc2302.github.io/currency_converter/",
+      img: "assets/project/project-cur.webp",
+    },
+    {
+      index: "08",
       title: "Secret Message Encoder",
       description: "Client-side cipher tool for encoding and decoding private text messages with instant copy support.",
       tech: ["HTML", "CSS", "JavaScript"],
@@ -36,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-five.webp",
     },
     {
-      index: "08",
+      index: "09",
       title: "Health Tracker",
       description: "Daily wellness and activity tracking web app with clean metric summaries and responsive layout.",
       tech: ["HTML", "CSS", "JavaScript"],
@@ -45,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-nine.webp",
     },
     {
-      index: "09",
+      index: "10",
       title: "Weather Forecast App",
       description: "Live city weather lookup displaying temperature, humidity, and atmospheric conditions via REST API.",
       tech: ["HTML", "CSS", "JavaScript", "REST API"],
@@ -54,7 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-eleven.webp",
     },
     {
-      index: "10",
+      index: "11",
       title: "BMI Calculator",
       description: "Interactive Body Mass Index calculator with instant category feedback and clean form validation.",
       tech: ["HTML", "CSS", "JavaScript"],
@@ -63,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-four.webp",
     },
     {
-      index: "11",
+      index: "12",
       title: "Tic-Tac-Toe",
       description: "Classic two-player strategy game with win-line detection, score tracking, and instant reset.",
       tech: ["HTML", "CSS", "JavaScript"],
@@ -72,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-six.webp",
     },
     {
-      index: "12",
+      index: "13",
       title: "E-Commerce Storefront",
       description: "Responsive multi-section online storefront layout with product showcases and modern grid styling.",
       tech: ["HTML", "CSS"],
@@ -81,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-three.webp",
     },
     {
-      index: "13",
+      index: "14",
       title: "Banglar Shasya Bima",
       description: "Informational crop insurance portal interface designed for clear regional agricultural scheme access.",
       tech: ["HTML", "CSS"],
@@ -90,7 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-eight.webp",
     },
     {
-      index: "14",
+      index: "15",
       title: "Sidcup Family Golf Clone",
       description: "Animated landing page recreation featuring smooth scroll choreography and interactive GSAP transitions.",
       tech: ["HTML", "CSS", "JavaScript", "GSAP"],
@@ -99,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-two.webp",
     },
     {
-      index: "15",
+      index: "16",
       title: "Simple Calculator",
       description: "Lightweight arithmetic calculator with responsive keypad layout and real-time expression evaluation.",
       tech: ["HTML", "CSS", "JavaScript"],
@@ -108,7 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
       img: "assets/project/project-twelve.webp",
     },
     {
-      index: "16",
+      index: "17",
       title: "Amazon UI Clone",
       description: "Desktop-first e-commerce homepage layout replicating navigation, hero banners, and category grids.",
       tech: ["HTML", "CSS"],

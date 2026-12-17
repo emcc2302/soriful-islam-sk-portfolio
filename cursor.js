@@ -160,6 +160,169 @@ class Particle {
   }
 }
 
+// FillFlick-style interactive spring-grid background canvas
+(function initInteractiveGrid() {
+  const gridCanvas = document.createElement("canvas");
+  gridCanvas.id = "gridCursorCanvas";
+  gridCanvas.setAttribute("aria-hidden", "true");
+  document.body.prepend(gridCanvas);
+
+  Object.assign(gridCanvas.style, {
+    position: "fixed",
+    inset: "0",
+    width: "100%",
+    height: "100%",
+    zIndex: "0",
+    pointerEvents: "none",
+  });
+
+  const gCtx = gridCanvas.getContext("2d");
+  if (!gCtx) return;
+
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const cell = 32;
+  const damping = 0.91;
+  const stiffness = 0.08;
+  const radius = 135;
+
+  let width = 0;
+  let height = 0;
+  let cols = 0;
+  let rows = 0;
+  let points = [];
+
+  const pointer = { x: -9999, y: -9999, vx: 0, vy: 0, active: false };
+
+  function buildGrid() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth;
+    height = window.innerHeight;
+    gridCanvas.width = Math.floor(width * dpr);
+    gridCanvas.height = Math.floor(height * dpr);
+    gridCanvas.style.width = `${width}px`;
+    gridCanvas.style.height = `${height}px`;
+    gCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    cols = Math.ceil(width / cell) + 2;
+    rows = Math.ceil(height / cell) + 2;
+    points = new Array(cols * rows);
+
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const ox = c * cell;
+        const oy = r * cell;
+        points[r * cols + c] = { ox, oy, x: ox, y: oy, vx: 0, vy: 0, energy: 0 };
+      }
+    }
+  }
+
+  function onPointerMove(e) {
+    if (prefersReducedMotion) return;
+    const px = e.clientX;
+    const py = e.clientY;
+    if (pointer.active) {
+      pointer.vx = Math.max(-28, Math.min(28, px - pointer.x));
+      pointer.vy = Math.max(-28, Math.min(28, py - pointer.y));
+    }
+    pointer.x = px;
+    pointer.y = py;
+    pointer.active = true;
+
+    const speed = Math.hypot(pointer.vx, pointer.vy);
+    if (speed < 0.2) return;
+
+    const minC = Math.max(0, Math.floor((px - radius) / cell));
+    const maxC = Math.min(cols - 1, Math.ceil((px + radius) / cell));
+    const minR = Math.max(0, Math.floor((py - radius) / cell));
+    const maxR = Math.min(rows - 1, Math.ceil((py + radius) / cell));
+
+    for (let r = minR; r <= maxR; r++) {
+      for (let c = minC; c <= maxC; c++) {
+        const pt = points[r * cols + c];
+        const dx = pt.ox - px;
+        const dy = pt.oy - py;
+        const dist = Math.hypot(dx, dy);
+        if (dist < radius && dist > 0.001) {
+          const falloff = Math.pow(1 - dist / radius, 2);
+          const force = Math.min(speed * 0.18, 4.2) * falloff;
+          pt.vx += (dx / dist) * force + pointer.vx * 0.06 * falloff;
+          pt.vy += (dy / dist) * force + pointer.vy * 0.06 * falloff;
+          pt.energy = Math.min(1, pt.energy + falloff * 0.75);
+        }
+      }
+    }
+  }
+
+  function onPointerLeave() {
+    pointer.active = false;
+    pointer.vx = 0;
+    pointer.vy = 0;
+  }
+
+  function renderGrid() {
+    gCtx.clearRect(0, 0, width, height);
+
+    for (let i = 0; i < points.length; i++) {
+      const pt = points[i];
+      pt.vx = (pt.vx + (pt.ox - pt.x) * stiffness) * damping;
+      pt.vy = (pt.vy + (pt.oy - pt.y) * stiffness) * damping;
+      pt.x += pt.vx;
+      pt.y += pt.vy;
+      pt.energy *= 0.94;
+    }
+
+    const isLight = isLightModeDetected();
+    const baseStroke = isLight ? "rgba(24, 24, 27, 0.085)" : "rgba(216, 184, 106, 0.07)";
+    gCtx.lineWidth = 1;
+
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const pt = points[r * cols + c];
+
+        if (c + 1 < cols) {
+          const right = points[r * cols + (c + 1)];
+          const energy = Math.max(pt.energy, right.energy);
+          gCtx.strokeStyle =
+            energy > 0.05
+              ? isLight
+                ? `rgba(154, 116, 36, ${(0.16 + energy * 0.34).toFixed(3)})`
+                : `rgba(216, 184, 106, ${(0.14 + energy * 0.38).toFixed(3)})`
+              : baseStroke;
+          gCtx.beginPath();
+          gCtx.moveTo(pt.x, pt.y);
+          gCtx.lineTo(right.x, right.y);
+          gCtx.stroke();
+        }
+
+        if (r + 1 < rows) {
+          const down = points[(r + 1) * cols + c];
+          const energy = Math.max(pt.energy, down.energy);
+          gCtx.strokeStyle =
+            energy > 0.05
+              ? isLight
+                ? `rgba(154, 116, 36, ${(0.16 + energy * 0.34).toFixed(3)})`
+                : `rgba(216, 184, 106, ${(0.14 + energy * 0.38).toFixed(3)})`
+              : baseStroke;
+          gCtx.beginPath();
+          gCtx.moveTo(pt.x, pt.y);
+          gCtx.lineTo(down.x, down.y);
+          gCtx.stroke();
+        }
+      }
+    }
+
+    if (!prefersReducedMotion) {
+      requestAnimationFrame(renderGrid);
+    }
+  }
+
+  buildGrid();
+  renderGrid();
+  window.addEventListener("resize", buildGrid);
+  window.addEventListener("pointermove", onPointerMove, { passive: true });
+  window.addEventListener("pointerleave", onPointerLeave);
+})();
+
 function animate() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 

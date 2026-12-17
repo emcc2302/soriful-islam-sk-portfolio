@@ -58,12 +58,9 @@ body {
   font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background-color: var(--bg);
   background-image:
-    linear-gradient(to right, rgba(216, 184, 106, 0.065) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(216, 184, 106, 0.065) 1px, transparent 1px),
     radial-gradient(circle at 15% 15%, rgba(216, 184, 106, 0.09), transparent 38%),
     radial-gradient(circle at 75% 85%, rgba(216, 184, 106, 0.07), transparent 42%),
     linear-gradient(160deg, #111113 0%, #1c1c1f 55%, #141416 100%);
-  background-size: 26px 26px, 26px 26px, 100% 100%, 100% 100%, 100% 100%;
   background-attachment: fixed;
   color: var(--text);
   line-height: 1.6;
@@ -73,12 +70,9 @@ body {
 
 body.light-mode {
   background-image:
-    linear-gradient(to right, rgba(24, 24, 27, 0.075) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(24, 24, 27, 0.075) 1px, transparent 1px),
     radial-gradient(circle at 15% 15%, rgba(216, 184, 106, 0.2), transparent 40%),
     radial-gradient(circle at 75% 85%, rgba(154, 116, 36, 0.12), transparent 42%),
     linear-gradient(160deg, #e5e3de 0%, #d2cfc8 55%, #dfdcd6 100%);
-  background-size: 26px 26px, 26px 26px, 100% 100%, 100% 100%, 100% 100%;
 }
 
 a {
@@ -93,6 +87,8 @@ img {
 
 .main-wrapper {
   flex: 1;
+  position: relative;
+  z-index: 1;
 }
 
 /* Navbar */
@@ -1291,6 +1287,8 @@ body.light-mode .contact-form textarea:focus {
 /* Footer */
 #footer {
   flex-shrink: 0;
+  position: relative;
+  z-index: 1;
   background: #141210;
   color: #e7e2d8;
   padding: 2rem 1.25rem;
